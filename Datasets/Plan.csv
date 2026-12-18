@@ -1,0 +1,13 @@
+plan_id,plan_name,monthly_fee
+1,Basic 5GB,120
+2,Basic 10GB,170
+3,Student 20GB,200
+4,Standard 25GB,250
+5,Standard 40GB,320
+6,Family,450
+7,Business,600
+8,Unlimited,800
+9,Unlimited Plus,950
+10,Tourist,150
+11,Senior,100
+12,Enterprise,1200

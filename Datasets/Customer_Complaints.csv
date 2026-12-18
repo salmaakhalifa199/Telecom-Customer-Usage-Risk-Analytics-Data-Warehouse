@@ -1,0 +1,1201 @@
+complaint_id,customer_id,complaint_type,status,created_date,resolved_date
+1,2435,Network,Open,2025-07-19,
+2,886,Service Quality,Open,2026-07-25,
+3,2534,Data Speed,Resolved,2025-11-12,2025-12-01
+4,2032,Customer Support,In Progress,2024-10-06,
+5,2869,Data Speed,Resolved,2025-09-16,2025-09-27
+6,2498,Customer Support,Resolved,2025-01-26,2025-02-05
+7,2686,Data Speed,Resolved,2026-07-28,2026-07-29
+8,836,Billing,Resolved,2025-11-02,2025-11-02
+9,2963,Data Speed,Resolved,2025-03-05,2025-04-03
+10,1976,Data Speed,Closed,2025-12-29,2026-01-28
+11,2839,Roaming,Closed,2025-04-18,2025-04-24
+12,533,Network,In Progress,2024-11-21,
+13,834,Network,Resolved,2026-07-26,2026-08-04
+14,1760,Service Quality,In Progress,2026-02-12,
+15,522,Roaming,Open,2024-09-22,
+16,941,Service Quality,Open,2026-08-03,
+17,1783,Data Speed,In Progress,2025-03-10,
+18,520,Roaming,Closed,2026-01-18,2026-01-20
+19,318,Roaming,Resolved,2025-09-12,2025-10-09
+20,454,Roaming,Closed,2026-07-26,2026-08-03
+21,2424,Network,In Progress,2026-07-31,
+22,279,Data Speed,Closed,2024-11-24,2024-12-08
+23,2831,Service Quality,Resolved,2026-08-01,2026-08-01
+24,2694,Network,Closed,2024-09-27,2024-10-19
+25,1650,Network,In Progress,2025-04-21,
+26,2713,Service Quality,Resolved,2024-08-31,2024-09-28
+27,598,Billing,In Progress,2025-07-10,
+28,2816,Billing,Resolved,2025-12-05,2025-12-05
+29,59,Roaming,Closed,2026-06-08,2026-06-30
+30,2324,Billing,Closed,2026-08-05,2026-08-05
+31,375,Service Quality,Open,2024-11-03,
+32,350,Customer Support,Closed,2024-11-23,2024-11-28
+33,148,Data Speed,Closed,2026-01-09,2026-01-16
+34,2427,Roaming,Closed,2026-01-19,2026-02-04
+35,650,Data Speed,Closed,2026-06-28,2026-07-17
+36,1861,Roaming,Resolved,2025-10-20,2025-10-22
+37,2671,Customer Support,Open,2025-10-04,
+38,2648,Network,Open,2026-08-06,
+39,2015,Service Quality,Open,2026-04-19,
+40,1675,Data Speed,Open,2026-07-09,
+41,948,Network,Resolved,2025-05-13,2025-06-10
+42,2108,Billing,Closed,2025-01-13,2025-02-06
+43,1054,Network,Resolved,2026-01-30,2026-02-18
+44,610,Customer Support,Open,2025-05-30,
+45,2870,Data Speed,Resolved,2025-06-01,2025-06-13
+46,1225,Roaming,In Progress,2025-01-12,
+47,2065,Billing,Closed,2026-05-01,2026-05-19
+48,2269,Billing,In Progress,2025-09-11,
+49,2868,Roaming,Resolved,2024-12-16,2024-12-19
+50,1718,Roaming,Closed,2025-12-30,2026-01-10
+51,2883,Roaming,Resolved,2026-03-24,2026-04-08
+52,1650,Network,In Progress,2024-04-10,
+53,1514,Customer Support,Closed,2024-12-19,2024-12-24
+54,2474,Customer Support,In Progress,2026-03-11,
+55,1006,Billing,In Progress,2025-10-25,
+56,992,Network,In Progress,2026-07-09,
+57,2418,Billing,Resolved,2025-11-22,2025-11-26
+58,2864,Billing,Open,2026-04-30,
+59,2432,Data Speed,Closed,2026-06-16,2026-07-05
+60,2360,Data Speed,Open,2025-05-12,
+61,2993,Customer Support,Open,2025-09-18,
+62,169,Network,Closed,2026-03-29,2026-04-24
+63,1328,Roaming,In Progress,2025-07-19,
+64,2608,Billing,Resolved,2025-07-02,2025-07-22
+65,98,Network,Closed,2026-07-04,2026-07-27
+66,1541,Network,Open,2026-06-02,
+67,1066,Service Quality,Resolved,2026-04-04,2026-04-05
+68,1152,Data Speed,Resolved,2026-05-12,2026-06-10
+69,2349,Service Quality,In Progress,2025-05-13,
+70,2978,Network,Resolved,2025-09-07,2025-10-06
+71,237,Service Quality,Closed,2024-08-15,2024-08-29
+72,496,Service Quality,Open,2026-05-31,
+73,282,Billing,In Progress,2026-08-02,
+74,2775,Roaming,Resolved,2025-12-09,2026-01-01
+75,924,Data Speed,Closed,2025-04-26,2025-05-14
+76,1471,Billing,Closed,2026-02-10,2026-02-23
+77,23,Roaming,Open,2025-02-24,
+78,307,Customer Support,Resolved,2025-05-31,2025-06-04
+79,46,Roaming,Resolved,2024-08-17,2024-08-29
+80,154,Network,Resolved,2025-08-28,2025-08-28
+81,2181,Roaming,Open,2026-04-03,
+82,2916,Service Quality,Open,2026-08-06,
+83,2812,Roaming,In Progress,2026-01-11,
+84,2760,Customer Support,Open,2026-06-14,
+85,2864,Service Quality,In Progress,2025-01-31,
+86,612,Service Quality,Resolved,2026-02-23,2026-02-27
+87,1440,Roaming,Closed,2026-07-15,2026-07-21
+88,525,Billing,Closed,2025-04-30,2025-05-13
+89,2866,Service Quality,Closed,2026-07-29,2026-08-05
+90,2500,Network,Resolved,2025-02-10,2025-02-26
+91,1154,Customer Support,Resolved,2025-10-17,2025-10-31
+92,2370,Network,Resolved,2025-01-13,2025-02-05
+93,1146,Data Speed,Open,2025-08-11,
+94,2614,Billing,Resolved,2025-03-17,2025-04-05
+95,532,Customer Support,In Progress,2025-10-30,
+96,315,Billing,Open,2026-08-06,
+97,1117,Data Speed,Resolved,2025-09-26,2025-10-04
+98,2185,Customer Support,Resolved,2026-03-08,2026-03-30
+99,2885,Service Quality,Open,2026-07-19,
+100,2222,Billing,Closed,2026-04-03,2026-04-20
+101,245,Data Speed,Resolved,2026-05-22,2026-06-18
+102,1999,Network,Open,2026-06-30,
+103,1542,Billing,In Progress,2025-08-20,
+104,1970,Billing,In Progress,2026-06-27,
+105,2614,Customer Support,Resolved,2025-09-08,2025-09-28
+106,335,Network,In Progress,2026-01-16,
+107,2261,Data Speed,Closed,2025-06-28,2025-07-18
+108,402,Customer Support,Closed,2026-07-29,2026-08-02
+109,600,Roaming,Open,2025-05-15,
+110,67,Roaming,Resolved,2026-04-25,2026-05-10
+111,1940,Data Speed,In Progress,2026-03-20,
+112,2392,Roaming,Open,2026-01-26,
+113,485,Data Speed,Open,2026-05-02,
+114,2749,Customer Support,Closed,2025-03-26,2025-04-01
+115,1378,Service Quality,Closed,2026-07-20,2026-08-05
+116,2644,Data Speed,Open,2026-01-20,
+117,1493,Service Quality,In Progress,2026-01-15,
+118,1705,Customer Support,Open,2026-07-22,
+119,2948,Service Quality,Closed,2026-04-11,2026-04-28
+120,262,Customer Support,In Progress,2026-02-17,
+121,1547,Customer Support,In Progress,2025-02-14,
+122,1261,Network,Open,2026-03-27,
+123,114,Service Quality,In Progress,2025-09-15,
+124,1763,Billing,In Progress,2025-09-01,
+125,2191,Roaming,Closed,2026-07-01,2026-07-12
+126,2259,Billing,Closed,2025-11-12,2025-11-30
+127,2071,Customer Support,In Progress,2025-09-19,
+128,628,Roaming,Open,2026-07-08,
+129,1140,Data Speed,Open,2026-03-21,
+130,1869,Customer Support,In Progress,2024-10-08,
+131,744,Customer Support,Open,2024-11-05,
+132,945,Network,In Progress,2026-03-10,
+133,2523,Roaming,Resolved,2026-05-27,2026-06-19
+134,1766,Network,In Progress,2025-12-30,
+135,346,Billing,In Progress,2026-03-05,
+136,2555,Roaming,In Progress,2026-05-20,
+137,869,Billing,In Progress,2026-03-30,
+138,2698,Billing,Resolved,2026-02-04,2026-03-04
+139,710,Service Quality,In Progress,2026-04-30,
+140,183,Service Quality,Closed,2025-03-04,2025-03-13
+141,1858,Customer Support,Closed,2026-05-26,2026-06-12
+142,1852,Customer Support,In Progress,2026-02-16,
+143,2669,Data Speed,In Progress,2025-06-30,
+144,750,Roaming,Closed,2026-07-31,2026-08-01
+145,743,Customer Support,Resolved,2025-09-27,2025-10-24
+146,1947,Roaming,Open,2026-02-02,
+147,1905,Network,Resolved,2026-08-07,2026-08-07
+148,1373,Network,Resolved,2026-01-24,2026-02-14
+149,339,Customer Support,In Progress,2026-07-09,
+150,1148,Data Speed,Closed,2025-08-22,2025-09-18
+151,712,Network,Open,2025-08-29,
+152,249,Service Quality,Open,2025-12-07,
+153,964,Data Speed,In Progress,2026-06-20,
+154,2782,Service Quality,Resolved,2026-03-26,2026-03-27
+155,1102,Service Quality,In Progress,2026-03-29,
+156,236,Service Quality,Closed,2025-06-09,2025-06-25
+157,1417,Network,Closed,2025-09-08,2025-09-29
+158,663,Data Speed,Resolved,2025-05-17,2025-06-14
+159,1569,Roaming,Resolved,2026-02-12,2026-02-27
+160,2137,Data Speed,Closed,2024-05-20,2024-05-30
+161,969,Billing,In Progress,2026-02-04,
+162,89,Data Speed,In Progress,2024-03-23,
+163,2926,Billing,Resolved,2025-12-14,2025-12-18
+164,594,Service Quality,Open,2026-04-09,
+165,1778,Customer Support,Open,2026-02-01,
+166,221,Roaming,Resolved,2024-11-25,2024-12-11
+167,836,Customer Support,In Progress,2026-03-25,
+168,275,Customer Support,Open,2024-05-31,
+169,1111,Roaming,In Progress,2025-07-26,
+170,648,Data Speed,Closed,2026-04-17,2026-04-19
+171,118,Network,Resolved,2025-10-26,2025-11-03
+172,575,Network,In Progress,2025-06-17,
+173,159,Service Quality,In Progress,2026-03-25,
+174,764,Data Speed,In Progress,2026-08-06,
+175,877,Data Speed,Open,2026-07-14,
+176,2614,Service Quality,Open,2024-06-07,
+177,740,Billing,In Progress,2025-07-08,
+178,1768,Service Quality,Open,2026-07-15,
+179,2184,Roaming,Closed,2026-03-05,2026-03-12
+180,426,Network,In Progress,2024-09-06,
+181,916,Billing,Resolved,2026-01-02,2026-01-23
+182,782,Customer Support,In Progress,2026-02-23,
+183,2386,Billing,Open,2024-05-13,
+184,1991,Data Speed,Resolved,2026-04-03,2026-04-21
+185,1121,Data Speed,Open,2026-05-01,
+186,1818,Network,Resolved,2025-12-07,2026-01-03
+187,2861,Customer Support,Open,2026-07-14,
+188,1870,Service Quality,Closed,2026-04-14,2026-04-20
+189,524,Billing,In Progress,2025-09-23,
+190,1527,Billing,Closed,2025-10-14,2025-10-29
+191,148,Customer Support,In Progress,2025-11-19,
+192,1846,Data Speed,Open,2026-03-24,
+193,2483,Data Speed,Closed,2025-06-12,2025-07-03
+194,892,Customer Support,Closed,2026-07-07,2026-07-18
+195,2456,Billing,Closed,2025-12-11,2025-12-25
+196,1284,Network,In Progress,2026-08-06,
+197,1133,Data Speed,Resolved,2025-12-14,2026-01-03
+198,2705,Roaming,In Progress,2025-10-23,
+199,245,Roaming,Closed,2025-10-24,2025-10-31
+200,1267,Roaming,In Progress,2025-11-04,
+201,36,Data Speed,Closed,2025-12-31,2026-01-04
+202,2172,Data Speed,Open,2026-07-21,
+203,2915,Network,Closed,2026-03-13,2026-04-06
+204,1895,Roaming,Open,2025-05-18,
+205,2151,Roaming,Open,2025-03-25,
+206,1718,Service Quality,Resolved,2025-10-20,2025-11-15
+207,1810,Service Quality,Resolved,2026-07-12,2026-08-02
+208,1619,Service Quality,Resolved,2026-05-04,2026-05-25
+209,743,Roaming,In Progress,2026-05-24,
+210,2003,Data Speed,In Progress,2026-04-27,
+211,321,Data Speed,Closed,2026-07-11,2026-07-20
+212,2967,Billing,In Progress,2025-09-14,
+213,2480,Network,Closed,2026-06-17,2026-06-20
+214,108,Data Speed,Open,2026-04-07,
+215,910,Network,Closed,2026-03-17,2026-03-28
+216,1452,Billing,Resolved,2025-04-08,2025-04-16
+217,2645,Network,In Progress,2025-11-05,
+218,1940,Network,Open,2026-03-14,
+219,1299,Billing,Closed,2026-02-19,2026-03-21
+220,2459,Billing,In Progress,2026-07-01,
+221,321,Data Speed,Open,2026-08-05,
+222,2243,Service Quality,Resolved,2026-02-21,2026-02-25
+223,665,Data Speed,Closed,2025-08-31,2025-09-29
+224,530,Data Speed,Closed,2025-08-01,2025-08-28
+225,698,Customer Support,Resolved,2024-03-13,2024-03-23
+226,1604,Roaming,Resolved,2025-07-16,2025-08-04
+227,1366,Service Quality,In Progress,2026-04-18,
+228,2911,Network,Closed,2025-10-30,2025-10-31
+229,703,Customer Support,Open,2026-06-13,
+230,1284,Service Quality,Open,2026-08-05,
+231,1940,Billing,In Progress,2026-07-24,
+232,686,Service Quality,In Progress,2024-08-22,
+233,1060,Customer Support,Open,2025-11-18,
+234,2234,Customer Support,Closed,2026-03-19,2026-03-27
+235,454,Service Quality,In Progress,2026-07-12,
+236,747,Customer Support,Open,2026-07-05,
+237,2115,Roaming,Closed,2026-07-25,2026-07-29
+238,1665,Data Speed,Resolved,2026-06-06,2026-06-30
+239,1121,Data Speed,In Progress,2026-01-24,
+240,167,Roaming,Closed,2026-07-04,2026-07-07
+241,1492,Customer Support,In Progress,2026-02-20,
+242,2831,Service Quality,Resolved,2026-07-31,2026-08-01
+243,354,Roaming,Open,2026-02-16,
+244,2492,Service Quality,Resolved,2025-10-25,2025-10-30
+245,1617,Billing,Open,2024-12-16,
+246,304,Customer Support,Resolved,2026-06-12,2026-06-29
+247,2283,Customer Support,In Progress,2026-07-28,
+248,852,Service Quality,Closed,2026-06-20,2026-06-24
+249,1915,Roaming,Closed,2026-03-26,2026-04-23
+250,85,Data Speed,Closed,2026-02-06,2026-02-27
+251,1105,Roaming,Closed,2026-07-23,2026-08-01
+252,1138,Customer Support,In Progress,2025-04-30,
+253,1853,Roaming,Open,2026-04-11,
+254,2874,Data Speed,In Progress,2026-04-21,
+255,659,Roaming,Open,2025-09-30,
+256,2580,Service Quality,In Progress,2025-12-08,
+257,2857,Customer Support,Open,2025-02-26,
+258,1435,Service Quality,In Progress,2026-05-03,
+259,1404,Roaming,Resolved,2024-08-30,2024-09-10
+260,2654,Billing,In Progress,2026-02-16,
+261,2459,Network,Resolved,2025-11-02,2025-11-11
+262,2146,Billing,In Progress,2025-09-18,
+263,722,Billing,Closed,2024-12-10,2024-12-11
+264,1456,Network,Open,2026-05-10,
+265,185,Roaming,Open,2026-06-01,
+266,1455,Customer Support,In Progress,2026-05-16,
+267,326,Customer Support,Open,2025-04-07,
+268,1094,Network,Closed,2024-11-15,2024-12-14
+269,472,Network,In Progress,2025-02-28,
+270,2700,Billing,In Progress,2026-07-01,
+271,746,Service Quality,In Progress,2025-10-22,
+272,1556,Data Speed,Resolved,2026-08-07,2026-08-07
+273,2361,Network,Open,2025-05-29,
+274,2346,Billing,Resolved,2026-06-13,2026-06-30
+275,1347,Network,Open,2025-09-22,
+276,621,Billing,Closed,2026-08-02,2026-08-04
+277,2742,Billing,Closed,2026-07-08,2026-07-12
+278,859,Service Quality,Open,2026-06-07,
+279,1528,Network,Resolved,2026-04-15,2026-04-22
+280,2101,Billing,Resolved,2026-02-08,2026-02-17
+281,2948,Service Quality,Resolved,2026-06-26,2026-07-25
+282,222,Network,Open,2026-04-24,
+283,2931,Billing,Open,2026-01-21,
+284,2083,Billing,In Progress,2025-08-12,
+285,1898,Customer Support,Closed,2025-07-11,2025-07-28
+286,854,Data Speed,In Progress,2026-06-11,
+287,1167,Network,Closed,2024-10-14,2024-10-14
+288,164,Data Speed,Open,2026-04-05,
+289,2777,Network,In Progress,2025-04-10,
+290,2511,Data Speed,In Progress,2026-06-27,
+291,962,Customer Support,Closed,2026-07-23,2026-07-27
+292,2572,Billing,Closed,2024-08-27,2024-09-04
+293,2754,Network,Open,2026-07-27,
+294,2369,Customer Support,Open,2026-06-30,
+295,1521,Service Quality,In Progress,2026-08-07,
+296,1466,Data Speed,Resolved,2026-07-08,2026-08-04
+297,1664,Customer Support,Resolved,2026-06-17,2026-07-01
+298,219,Roaming,Open,2026-06-29,
+299,2388,Data Speed,In Progress,2026-01-29,
+300,2574,Network,Open,2026-07-04,
+301,1872,Service Quality,In Progress,2026-03-19,
+302,719,Data Speed,Closed,2024-06-20,2024-07-01
+303,643,Service Quality,In Progress,2024-05-30,
+304,2733,Network,Closed,2026-04-17,2026-05-13
+305,745,Billing,In Progress,2026-03-01,
+306,1879,Data Speed,In Progress,2025-03-25,
+307,2039,Roaming,Closed,2025-11-21,2025-11-30
+308,2781,Billing,Closed,2025-09-28,2025-10-01
+309,66,Data Speed,Resolved,2024-12-24,2025-01-08
+310,1347,Roaming,Open,2025-12-04,
+311,1994,Network,Resolved,2026-06-05,2026-06-22
+312,816,Billing,In Progress,2026-05-27,
+313,118,Customer Support,Resolved,2026-01-09,2026-01-30
+314,1966,Customer Support,Closed,2024-07-16,2024-07-22
+315,1707,Network,Resolved,2026-04-12,2026-04-21
+316,2817,Customer Support,Resolved,2026-01-13,2026-02-11
+317,86,Billing,Resolved,2026-05-31,2026-06-03
+318,1961,Network,Resolved,2026-07-08,2026-07-20
+319,1952,Network,In Progress,2026-02-14,
+320,2345,Billing,Resolved,2026-02-17,2026-02-21
+321,2380,Network,In Progress,2026-02-12,
+322,205,Network,Open,2026-05-12,
+323,770,Service Quality,Open,2026-03-11,
+324,2845,Roaming,Closed,2026-04-30,2026-05-19
+325,2935,Network,Closed,2026-02-10,2026-02-11
+326,66,Network,Closed,2025-07-23,2025-08-12
+327,754,Service Quality,Resolved,2025-12-29,2026-01-04
+328,2469,Roaming,In Progress,2026-07-23,
+329,2264,Roaming,In Progress,2025-07-17,
+330,2222,Data Speed,Resolved,2025-08-07,2025-08-21
+331,2144,Service Quality,Resolved,2025-03-24,2025-04-01
+332,1115,Customer Support,In Progress,2025-12-05,
+333,864,Billing,Closed,2026-05-25,2026-06-23
+334,716,Customer Support,Closed,2026-05-01,2026-05-16
+335,1192,Network,Closed,2026-06-09,2026-06-28
+336,2840,Service Quality,In Progress,2025-12-02,
+337,2334,Customer Support,Resolved,2026-07-06,2026-07-25
+338,2556,Billing,Open,2026-02-18,
+339,1578,Roaming,Closed,2026-04-08,2026-04-19
+340,2765,Network,Resolved,2026-03-17,2026-03-30
+341,1729,Roaming,Open,2026-01-15,
+342,1447,Service Quality,Open,2026-04-26,
+343,936,Roaming,Closed,2026-07-28,2026-08-01
+344,2314,Service Quality,Open,2026-02-24,
+345,1026,Network,Resolved,2024-12-14,2024-12-30
+346,1916,Service Quality,Open,2026-07-18,
+347,1222,Billing,In Progress,2025-09-16,
+348,2043,Billing,Resolved,2026-03-11,2026-04-08
+349,2885,Service Quality,Resolved,2026-07-25,2026-08-01
+350,2402,Roaming,Open,2025-12-03,
+351,1085,Data Speed,Closed,2026-03-21,2026-03-28
+352,1057,Data Speed,Open,2026-07-25,
+353,1459,Customer Support,Closed,2026-06-21,2026-07-11
+354,1953,Data Speed,Closed,2026-06-27,2026-06-30
+355,1191,Roaming,In Progress,2026-04-20,
+356,418,Service Quality,Closed,2026-07-14,2026-07-17
+357,315,Customer Support,In Progress,2026-08-04,
+358,1224,Network,Closed,2026-06-22,2026-06-29
+359,355,Service Quality,Open,2026-05-10,
+360,2479,Billing,Resolved,2025-10-28,2025-11-10
+361,538,Data Speed,Open,2026-07-21,
+362,2500,Roaming,Resolved,2026-01-26,2026-02-24
+363,2211,Network,Open,2025-11-07,
+364,700,Customer Support,Open,2026-06-28,
+365,1712,Customer Support,Resolved,2026-05-03,2026-05-12
+366,2517,Data Speed,Closed,2026-07-27,2026-07-27
+367,104,Service Quality,Resolved,2025-11-12,2025-12-06
+368,197,Network,Resolved,2026-06-16,2026-07-03
+369,194,Service Quality,In Progress,2024-05-29,
+370,2641,Roaming,Closed,2025-08-08,2025-09-01
+371,2965,Service Quality,In Progress,2025-04-09,
+372,2145,Data Speed,Resolved,2024-12-03,2024-12-21
+373,707,Network,Open,2026-06-21,
+374,2578,Roaming,Resolved,2026-04-10,2026-04-20
+375,1292,Network,In Progress,2026-01-18,
+376,830,Network,Resolved,2026-01-29,2026-02-10
+377,1360,Customer Support,Closed,2026-06-14,2026-07-10
+378,2449,Data Speed,Open,2025-06-21,
+379,939,Customer Support,Resolved,2024-11-22,2024-12-12
+380,635,Roaming,In Progress,2026-06-18,
+381,2316,Network,Open,2026-03-14,
+382,1043,Customer Support,Open,2026-03-03,
+383,2050,Roaming,In Progress,2025-03-22,
+384,2384,Network,In Progress,2025-06-12,
+385,134,Billing,Resolved,2026-02-21,2026-03-11
+386,2636,Billing,Closed,2026-04-29,2026-05-20
+387,2744,Service Quality,Closed,2025-12-19,2026-01-18
+388,546,Service Quality,Resolved,2025-11-24,2025-12-18
+389,216,Billing,In Progress,2026-06-19,
+390,946,Billing,Open,2026-01-24,
+391,1220,Roaming,Resolved,2025-04-30,2025-05-30
+392,2904,Data Speed,Closed,2026-06-09,2026-06-19
+393,2388,Customer Support,In Progress,2026-03-25,
+394,728,Data Speed,Closed,2026-05-06,2026-05-23
+395,80,Billing,Resolved,2026-06-21,2026-07-01
+396,2208,Customer Support,Open,2026-07-12,
+397,2420,Network,Open,2025-12-02,
+398,1721,Roaming,Resolved,2026-01-09,2026-01-29
+399,540,Network,Resolved,2026-03-13,2026-04-06
+400,1040,Service Quality,In Progress,2025-07-13,
+401,853,Data Speed,Closed,2026-07-19,2026-07-24
+402,2306,Data Speed,Resolved,2026-02-24,2026-03-06
+403,2653,Data Speed,Open,2026-04-24,
+404,571,Roaming,Open,2025-01-29,
+405,316,Data Speed,Closed,2026-05-21,2026-05-23
+406,2386,Data Speed,Resolved,2024-06-20,2024-07-20
+407,2411,Service Quality,Resolved,2024-06-27,2024-07-27
+408,1585,Customer Support,Closed,2025-08-24,2025-09-04
+409,266,Customer Support,Resolved,2024-11-06,2024-12-04
+410,1773,Billing,Open,2024-10-14,
+411,298,Customer Support,In Progress,2026-07-20,
+412,734,Customer Support,Resolved,2026-07-07,2026-08-04
+413,2493,Service Quality,Closed,2025-02-24,2025-03-17
+414,1835,Billing,Open,2025-04-22,
+415,1665,Network,In Progress,2026-08-02,
+416,2956,Billing,Open,2025-02-04,
+417,279,Service Quality,Resolved,2025-02-15,2025-02-28
+418,1528,Service Quality,Closed,2025-12-02,2025-12-09
+419,907,Roaming,Open,2026-06-01,
+420,645,Customer Support,Open,2026-04-27,
+421,2046,Service Quality,In Progress,2025-02-27,
+422,2133,Customer Support,Open,2024-07-13,
+423,1971,Service Quality,In Progress,2026-07-22,
+424,2067,Network,Open,2025-12-14,
+425,2281,Data Speed,Open,2025-08-17,
+426,1925,Data Speed,In Progress,2025-12-01,
+427,1824,Network,Closed,2025-07-04,2025-07-19
+428,477,Roaming,Closed,2026-02-14,2026-03-14
+429,72,Roaming,In Progress,2026-08-01,
+430,750,Customer Support,Resolved,2025-10-12,2025-11-10
+431,662,Billing,Resolved,2025-08-21,2025-09-03
+432,1050,Roaming,Closed,2025-11-26,2025-12-19
+433,417,Data Speed,Open,2026-02-13,
+434,1284,Roaming,In Progress,2026-08-05,
+435,57,Roaming,Closed,2025-09-11,2025-10-11
+436,1868,Customer Support,Open,2026-03-16,
+437,68,Customer Support,In Progress,2026-06-05,
+438,1287,Network,In Progress,2026-06-23,
+439,2409,Data Speed,Closed,2025-08-21,2025-09-06
+440,1667,Data Speed,In Progress,2026-08-05,
+441,84,Billing,In Progress,2026-06-05,
+442,2557,Roaming,Open,2025-12-04,
+443,963,Billing,Closed,2026-06-28,2026-07-20
+444,967,Customer Support,In Progress,2026-03-23,
+445,2240,Roaming,Open,2026-04-06,
+446,595,Network,Closed,2025-02-12,2025-02-26
+447,2727,Roaming,Closed,2026-07-08,2026-08-07
+448,2724,Customer Support,In Progress,2025-05-16,
+449,855,Billing,In Progress,2026-05-22,
+450,1960,Customer Support,Resolved,2026-08-02,2026-08-02
+451,1171,Customer Support,Resolved,2026-07-04,2026-07-30
+452,2069,Service Quality,Open,2026-07-23,
+453,2762,Customer Support,Open,2025-07-16,
+454,2899,Roaming,Closed,2026-02-27,2026-02-28
+455,2516,Customer Support,Open,2026-05-13,
+456,222,Customer Support,Resolved,2025-11-12,2025-12-05
+457,1139,Network,Resolved,2025-09-24,2025-10-05
+458,833,Data Speed,Resolved,2024-10-22,2024-10-30
+459,2704,Network,Closed,2026-04-28,2026-05-08
+460,1816,Customer Support,Open,2026-07-19,
+461,1073,Customer Support,Open,2024-10-07,
+462,1137,Roaming,Resolved,2025-08-20,2025-08-26
+463,2188,Network,Open,2026-05-12,
+464,1364,Billing,Closed,2025-05-03,2025-05-18
+465,675,Data Speed,Open,2025-11-23,
+466,2533,Network,Open,2025-01-28,
+467,1816,Network,Closed,2026-07-29,2026-08-03
+468,268,Network,In Progress,2026-06-10,
+469,2105,Roaming,Closed,2025-05-23,2025-05-23
+470,285,Network,Resolved,2026-07-29,2026-08-06
+471,1487,Roaming,Open,2026-04-10,
+472,2855,Data Speed,In Progress,2024-12-06,
+473,198,Customer Support,Closed,2026-05-01,2026-05-27
+474,625,Customer Support,Open,2025-06-05,
+475,1530,Customer Support,Open,2025-02-11,
+476,2638,Customer Support,Resolved,2026-08-04,2026-08-04
+477,2120,Data Speed,Resolved,2025-06-25,2025-07-14
+478,1111,Roaming,Open,2026-01-10,
+479,1633,Customer Support,Closed,2025-08-12,2025-08-23
+480,717,Data Speed,In Progress,2026-04-16,
+481,2304,Data Speed,Open,2025-01-25,
+482,2106,Data Speed,Open,2025-03-30,
+483,1447,Customer Support,In Progress,2026-06-04,
+484,1444,Customer Support,Closed,2024-05-10,2024-05-20
+485,1042,Roaming,In Progress,2025-11-16,
+486,758,Service Quality,Open,2025-12-17,
+487,972,Roaming,Resolved,2026-07-07,2026-08-04
+488,2248,Customer Support,Closed,2026-08-05,2026-08-05
+489,1697,Network,Open,2024-09-13,
+490,1854,Billing,Closed,2026-06-13,2026-07-04
+491,1900,Network,Closed,2026-05-14,2026-06-06
+492,873,Customer Support,Closed,2024-02-24,2024-03-21
+493,190,Roaming,Open,2026-05-24,
+494,2222,Customer Support,Closed,2025-12-24,2026-01-12
+495,203,Billing,In Progress,2026-02-25,
+496,2077,Service Quality,Closed,2026-05-08,2026-06-07
+497,1814,Customer Support,In Progress,2025-05-26,
+498,597,Customer Support,Closed,2026-06-14,2026-07-14
+499,2568,Customer Support,Open,2026-04-14,
+500,2362,Data Speed,In Progress,2025-02-01,
+501,1284,Data Speed,Open,2026-08-04,
+502,1786,Billing,Open,2025-09-27,
+503,275,Service Quality,Closed,2025-04-04,2025-05-04
+504,1988,Roaming,Resolved,2026-06-09,2026-06-12
+505,295,Data Speed,Open,2025-06-20,
+506,680,Data Speed,Resolved,2026-01-15,2026-01-18
+507,2027,Roaming,Closed,2026-06-08,2026-07-03
+508,1365,Service Quality,In Progress,2026-03-20,
+509,1024,Customer Support,Closed,2024-11-02,2024-12-01
+510,270,Service Quality,In Progress,2025-09-25,
+511,2874,Billing,Open,2026-01-30,
+512,232,Service Quality,Open,2026-04-09,
+513,853,Billing,Resolved,2026-07-07,2026-07-12
+514,2673,Customer Support,In Progress,2025-08-14,
+515,445,Data Speed,Closed,2024-09-01,2024-09-11
+516,2206,Network,Closed,2025-08-11,2025-09-08
+517,130,Billing,In Progress,2026-02-28,
+518,951,Billing,Resolved,2026-06-27,2026-07-25
+519,1883,Service Quality,Closed,2025-04-03,2025-05-02
+520,1717,Billing,Closed,2026-06-17,2026-06-20
+521,2166,Customer Support,Resolved,2026-03-16,2026-04-03
+522,2435,Network,In Progress,2025-04-30,
+523,98,Data Speed,Closed,2026-08-03,2026-08-06
+524,712,Data Speed,In Progress,2026-03-29,
+525,1005,Customer Support,Resolved,2024-11-09,2024-11-23
+526,1234,Service Quality,Closed,2026-07-11,2026-07-22
+527,2818,Billing,In Progress,2026-07-19,
+528,2245,Customer Support,Resolved,2025-07-18,2025-08-16
+529,1957,Service Quality,Closed,2025-03-22,2025-04-16
+530,596,Data Speed,Open,2025-06-09,
+531,966,Data Speed,Resolved,2026-02-17,2026-03-04
+532,2029,Service Quality,Open,2025-04-06,
+533,729,Billing,Resolved,2025-03-13,2025-03-21
+534,2315,Network,In Progress,2026-07-31,
+535,925,Billing,In Progress,2026-06-21,
+536,2904,Data Speed,In Progress,2025-12-06,
+537,1309,Service Quality,Closed,2025-04-11,2025-05-06
+538,2285,Data Speed,Open,2025-02-08,
+539,82,Billing,In Progress,2024-06-29,
+540,1814,Customer Support,Resolved,2024-08-05,2024-08-17
+541,1794,Customer Support,Resolved,2026-06-26,2026-07-03
+542,2883,Data Speed,Resolved,2026-02-02,2026-02-17
+543,1552,Billing,Closed,2026-03-21,2026-04-14
+544,2394,Service Quality,Open,2024-10-30,
+545,1151,Service Quality,In Progress,2025-11-23,
+546,2702,Service Quality,Resolved,2026-07-24,2026-07-28
+547,2107,Network,Open,2025-12-29,
+548,572,Roaming,Closed,2025-09-12,2025-09-15
+549,807,Billing,Resolved,2026-07-17,2026-07-31
+550,279,Data Speed,In Progress,2026-05-26,
+551,2663,Customer Support,Open,2026-05-02,
+552,1864,Customer Support,In Progress,2026-06-29,
+553,1541,Billing,In Progress,2024-11-05,
+554,2556,Network,Open,2026-07-28,
+555,257,Customer Support,Resolved,2026-01-24,2026-02-17
+556,1573,Billing,Open,2025-11-10,
+557,1745,Customer Support,In Progress,2026-01-12,
+558,2954,Roaming,Open,2026-03-11,
+559,489,Roaming,In Progress,2025-08-09,
+560,1880,Network,Resolved,2026-03-15,2026-04-14
+561,1646,Roaming,Closed,2026-06-15,2026-07-09
+562,375,Customer Support,Resolved,2025-03-23,2025-03-31
+563,1407,Roaming,Closed,2026-08-05,2026-08-06
+564,2716,Billing,Closed,2026-03-30,2026-04-19
+565,1057,Service Quality,In Progress,2025-09-14,
+566,1736,Customer Support,Resolved,2026-07-17,2026-08-01
+567,1841,Billing,Resolved,2024-12-21,2025-01-04
+568,237,Billing,Closed,2025-09-05,2025-09-16
+569,1252,Roaming,Resolved,2024-05-25,2024-05-27
+570,638,Service Quality,Resolved,2025-09-29,2025-10-04
+571,1147,Customer Support,Open,2025-10-25,
+572,825,Network,Open,2024-09-15,
+573,143,Customer Support,Open,2024-05-26,
+574,1689,Network,In Progress,2026-01-27,
+575,106,Roaming,Resolved,2026-06-11,2026-06-11
+576,2212,Service Quality,In Progress,2026-04-02,
+577,2438,Service Quality,Open,2025-08-07,
+578,2025,Data Speed,Closed,2025-02-17,2025-03-18
+579,143,Customer Support,Closed,2024-11-30,2024-12-12
+580,462,Customer Support,Open,2025-09-26,
+581,875,Service Quality,Open,2026-05-23,
+582,359,Customer Support,Open,2026-03-03,
+583,1731,Data Speed,Resolved,2025-07-28,2025-08-23
+584,486,Data Speed,Open,2026-01-20,
+585,1736,Network,Resolved,2026-07-03,2026-07-31
+586,179,Customer Support,Closed,2026-06-26,2026-07-13
+587,1351,Network,In Progress,2024-09-26,
+588,1424,Network,Closed,2026-06-14,2026-06-30
+589,71,Data Speed,In Progress,2026-08-03,
+590,2356,Network,Closed,2026-06-06,2026-06-07
+591,2318,Roaming,Closed,2025-08-31,2025-09-11
+592,2913,Network,Open,2026-05-10,
+593,515,Customer Support,In Progress,2025-04-28,
+594,878,Data Speed,Open,2026-06-26,
+595,2182,Service Quality,Resolved,2026-04-01,2026-04-20
+596,1706,Billing,Open,2026-04-06,
+597,1883,Customer Support,Resolved,2026-02-13,2026-02-19
+598,2409,Customer Support,Resolved,2026-05-23,2026-06-12
+599,701,Service Quality,Open,2025-11-04,
+600,2136,Roaming,Open,2025-12-31,
+601,2649,Service Quality,Resolved,2026-01-26,2026-01-26
+602,2293,Customer Support,Resolved,2024-11-01,2024-11-03
+603,321,Service Quality,Resolved,2026-03-01,2026-03-30
+604,953,Customer Support,In Progress,2026-06-28,
+605,2748,Roaming,Open,2025-11-08,
+606,2837,Roaming,In Progress,2026-05-01,
+607,2654,Customer Support,Closed,2026-02-17,2026-03-14
+608,1606,Network,Closed,2025-11-20,2025-12-14
+609,504,Roaming,Closed,2026-05-10,2026-05-15
+610,2523,Network,Open,2026-07-26,
+611,1766,Network,Open,2026-07-09,
+612,2257,Roaming,Closed,2025-01-29,2025-01-31
+613,2887,Billing,Resolved,2025-09-01,2025-09-06
+614,325,Billing,Closed,2026-03-01,2026-03-22
+615,115,Customer Support,Closed,2025-02-05,2025-02-23
+616,926,Service Quality,In Progress,2025-06-04,
+617,2635,Billing,Closed,2025-05-25,2025-06-12
+618,1677,Billing,Open,2026-04-15,
+619,2577,Service Quality,Closed,2025-09-09,2025-10-06
+620,1246,Billing,Resolved,2025-08-27,2025-08-29
+621,254,Data Speed,Resolved,2026-05-15,2026-06-10
+622,1868,Network,Closed,2026-05-17,2026-06-14
+623,943,Customer Support,In Progress,2026-07-20,
+624,1534,Network,In Progress,2026-03-27,
+625,2447,Service Quality,In Progress,2025-05-17,
+626,294,Roaming,Open,2026-03-14,
+627,2902,Billing,Closed,2025-04-03,2025-04-06
+628,207,Roaming,In Progress,2026-08-07,
+629,1729,Data Speed,Resolved,2026-05-21,2026-06-01
+630,2808,Billing,In Progress,2025-03-12,
+631,2046,Billing,In Progress,2025-06-06,
+632,1043,Service Quality,Closed,2025-05-10,2025-05-29
+633,650,Data Speed,Closed,2026-06-20,2026-07-09
+634,1899,Service Quality,Closed,2026-06-27,2026-06-28
+635,992,Customer Support,Resolved,2025-09-16,2025-10-14
+636,1960,Data Speed,In Progress,2026-06-10,
+637,2577,Service Quality,Closed,2026-04-11,2026-04-18
+638,1510,Service Quality,Closed,2026-06-29,2026-07-29
+639,2512,Network,In Progress,2026-03-21,
+640,774,Billing,Closed,2026-07-19,2026-07-25
+641,2,Data Speed,In Progress,2026-03-20,
+642,638,Roaming,Closed,2025-10-12,2025-11-08
+643,1147,Customer Support,In Progress,2026-07-10,
+644,1505,Network,Open,2026-03-31,
+645,2277,Network,Resolved,2026-05-11,2026-05-23
+646,1981,Roaming,Open,2025-09-09,
+647,185,Data Speed,Closed,2025-05-21,2025-06-01
+648,592,Network,Resolved,2026-08-07,2026-08-07
+649,781,Customer Support,Closed,2026-04-23,2026-05-08
+650,2467,Data Speed,Open,2025-09-04,
+651,1376,Service Quality,Closed,2025-12-21,2026-01-13
+652,1230,Service Quality,Closed,2026-08-05,2026-08-07
+653,355,Billing,Open,2026-07-31,
+654,1429,Data Speed,Resolved,2025-08-09,2025-08-21
+655,874,Data Speed,Closed,2025-03-30,2025-04-03
+656,2087,Service Quality,Resolved,2026-07-06,2026-07-12
+657,1762,Customer Support,Closed,2026-05-18,2026-05-28
+658,695,Billing,Closed,2025-07-19,2025-07-23
+659,2300,Service Quality,In Progress,2026-07-16,
+660,1812,Roaming,In Progress,2026-03-19,
+661,749,Data Speed,Open,2025-01-16,
+662,1019,Data Speed,Open,2026-06-15,
+663,2185,Data Speed,In Progress,2025-03-08,
+664,1079,Customer Support,Open,2025-06-08,
+665,1450,Customer Support,In Progress,2025-11-02,
+666,16,Data Speed,Resolved,2025-11-29,2025-12-10
+667,478,Customer Support,Resolved,2025-09-16,2025-10-10
+668,923,Customer Support,In Progress,2024-10-11,
+669,1136,Data Speed,Open,2025-04-30,
+670,2307,Customer Support,In Progress,2026-03-22,
+671,143,Service Quality,Closed,2025-04-05,2025-04-11
+672,2871,Service Quality,Resolved,2026-06-05,2026-06-06
+673,450,Service Quality,Closed,2025-09-19,2025-10-13
+674,2710,Billing,Resolved,2026-03-04,2026-03-07
+675,2150,Billing,Open,2025-05-09,
+676,1448,Customer Support,In Progress,2025-09-13,
+677,944,Customer Support,Resolved,2026-07-19,2026-07-27
+678,329,Network,Open,2025-09-16,
+679,976,Service Quality,In Progress,2026-06-29,
+680,1235,Data Speed,In Progress,2026-08-04,
+681,2868,Data Speed,In Progress,2026-03-04,
+682,283,Roaming,In Progress,2025-12-26,
+683,2495,Network,In Progress,2026-07-09,
+684,295,Network,Resolved,2026-02-06,2026-02-12
+685,1093,Data Speed,In Progress,2026-04-22,
+686,1987,Billing,In Progress,2025-10-25,
+687,1351,Customer Support,Resolved,2026-07-11,2026-07-24
+688,343,Service Quality,Closed,2024-11-30,2024-12-12
+689,2592,Roaming,Closed,2026-06-16,2026-07-15
+690,865,Roaming,In Progress,2026-02-02,
+691,1104,Service Quality,Resolved,2026-06-20,2026-07-01
+692,2669,Data Speed,Resolved,2026-06-23,2026-07-05
+693,1814,Customer Support,Open,2024-08-03,
+694,395,Billing,In Progress,2026-01-04,
+695,1391,Network,Open,2026-04-04,
+696,1474,Service Quality,Open,2026-05-25,
+697,1000,Network,In Progress,2026-01-31,
+698,2902,Network,Resolved,2025-11-06,2025-11-27
+699,975,Service Quality,Closed,2026-04-14,2026-05-09
+700,2230,Roaming,In Progress,2024-12-21,
+701,2407,Network,Open,2024-05-08,
+702,348,Service Quality,Resolved,2025-07-07,2025-08-04
+703,2984,Network,In Progress,2024-06-25,
+704,867,Service Quality,In Progress,2025-10-15,
+705,989,Customer Support,Closed,2026-07-22,2026-08-06
+706,961,Data Speed,In Progress,2025-09-05,
+707,282,Customer Support,Closed,2026-07-30,2026-07-30
+708,2250,Customer Support,In Progress,2025-12-19,
+709,1837,Network,Resolved,2025-11-08,2025-12-08
+710,2419,Data Speed,Closed,2025-09-19,2025-10-15
+711,1376,Billing,Open,2026-02-13,
+712,1288,Network,In Progress,2024-09-10,
+713,894,Service Quality,Open,2025-08-07,
+714,1960,Data Speed,In Progress,2026-02-09,
+715,530,Billing,Resolved,2026-04-04,2026-04-04
+716,1030,Service Quality,Closed,2025-08-13,2025-08-29
+717,1519,Data Speed,Closed,2026-06-15,2026-07-02
+718,2840,Service Quality,Closed,2025-07-23,2025-08-16
+719,2185,Data Speed,Open,2026-02-18,
+720,2083,Service Quality,Open,2026-05-01,
+721,1997,Roaming,In Progress,2026-06-27,
+722,2782,Data Speed,Resolved,2026-07-08,2026-07-16
+723,243,Billing,Open,2025-05-04,
+724,991,Service Quality,Open,2025-10-02,
+725,1338,Service Quality,In Progress,2026-04-24,
+726,675,Network,In Progress,2026-02-16,
+727,373,Service Quality,In Progress,2025-09-06,
+728,593,Data Speed,In Progress,2026-02-02,
+729,859,Billing,Closed,2026-05-04,2026-05-22
+730,274,Billing,Closed,2026-03-03,2026-03-20
+731,798,Data Speed,Closed,2025-11-09,2025-12-05
+732,2827,Roaming,Open,2026-03-13,
+733,2427,Data Speed,In Progress,2025-12-03,
+734,2875,Customer Support,Resolved,2025-11-05,2025-11-11
+735,833,Network,In Progress,2026-02-09,
+736,2115,Roaming,Resolved,2026-07-22,2026-07-22
+737,601,Customer Support,Open,2025-06-24,
+738,1305,Service Quality,Closed,2026-07-03,2026-07-03
+739,2421,Customer Support,In Progress,2026-03-06,
+740,2661,Network,Closed,2026-07-13,2026-07-13
+741,2020,Roaming,Closed,2026-05-12,2026-05-15
+742,84,Network,Closed,2026-04-16,2026-05-11
+743,2220,Roaming,Closed,2026-01-05,2026-01-11
+744,1828,Roaming,Resolved,2026-08-07,2026-08-07
+745,477,Billing,In Progress,2026-06-01,
+746,937,Roaming,Resolved,2025-11-24,2025-12-21
+747,1224,Billing,In Progress,2026-07-26,
+748,2284,Customer Support,Open,2025-09-13,
+749,1659,Billing,Open,2025-06-24,
+750,859,Network,Closed,2026-07-14,2026-07-28
+751,2430,Customer Support,Open,2026-08-06,
+752,97,Service Quality,Open,2026-02-08,
+753,1269,Data Speed,In Progress,2026-07-21,
+754,2765,Roaming,Open,2024-04-14,
+755,435,Roaming,Open,2025-11-25,
+756,1442,Billing,In Progress,2026-07-15,
+757,1442,Customer Support,Closed,2026-07-01,2026-07-28
+758,73,Customer Support,Resolved,2025-12-24,2025-12-31
+759,1803,Service Quality,In Progress,2025-02-24,
+760,1141,Service Quality,Closed,2026-07-07,2026-07-27
+761,1601,Network,Open,2026-08-03,
+762,663,Roaming,In Progress,2025-12-31,
+763,1308,Service Quality,Resolved,2026-07-24,2026-07-28
+764,2361,Service Quality,In Progress,2025-06-10,
+765,1243,Data Speed,Resolved,2026-06-27,2026-07-22
+766,1718,Data Speed,Closed,2025-07-30,2025-08-20
+767,1423,Service Quality,Closed,2025-11-09,2025-11-19
+768,2876,Data Speed,Open,2026-01-25,
+769,2778,Customer Support,Open,2026-02-06,
+770,1924,Network,Resolved,2025-11-24,2025-11-24
+771,951,Billing,In Progress,2026-06-14,
+772,1646,Service Quality,Resolved,2026-05-23,2026-06-11
+773,1571,Service Quality,Open,2026-05-18,
+774,1427,Data Speed,Open,2024-05-15,
+775,120,Network,Resolved,2026-03-26,2026-04-25
+776,678,Billing,In Progress,2026-05-19,
+777,2881,Roaming,Open,2025-04-03,
+778,1490,Roaming,Open,2024-12-28,
+779,809,Network,Resolved,2025-09-11,2025-09-15
+780,2847,Billing,Open,2025-08-13,
+781,196,Network,In Progress,2025-06-30,
+782,410,Network,Resolved,2024-02-14,2024-03-08
+783,2167,Billing,Resolved,2026-07-03,2026-07-26
+784,1999,Data Speed,Open,2025-03-22,
+785,504,Network,Closed,2026-02-27,2026-03-17
+786,165,Roaming,In Progress,2026-02-09,
+787,2743,Customer Support,In Progress,2026-01-24,
+788,405,Roaming,In Progress,2026-07-14,
+789,859,Service Quality,In Progress,2026-06-15,
+790,2896,Data Speed,Open,2026-01-15,
+791,2245,Billing,In Progress,2024-11-25,
+792,210,Customer Support,Closed,2025-02-05,2025-02-16
+793,1025,Roaming,Open,2024-12-18,
+794,1275,Network,Closed,2024-09-30,2024-10-11
+795,1910,Roaming,Open,2026-07-30,
+796,2625,Roaming,Open,2026-04-07,
+797,127,Data Speed,In Progress,2026-05-09,
+798,1387,Data Speed,Open,2025-04-12,
+799,2294,Network,In Progress,2025-01-05,
+800,173,Network,In Progress,2025-02-20,
+801,2148,Customer Support,Closed,2024-11-21,2024-12-07
+802,1788,Roaming,Resolved,2026-07-28,2026-07-29
+803,1591,Network,Closed,2025-10-31,2025-11-06
+804,627,Service Quality,Open,2026-06-25,
+805,1835,Data Speed,In Progress,2025-04-29,
+806,2938,Data Speed,Resolved,2026-03-26,2026-03-29
+807,421,Service Quality,In Progress,2025-11-03,
+808,2481,Customer Support,Open,2025-09-23,
+809,1752,Service Quality,Closed,2026-07-31,2026-08-04
+810,2914,Service Quality,In Progress,2025-07-03,
+811,1900,Network,Resolved,2025-12-21,2025-12-27
+812,1083,Customer Support,In Progress,2025-11-06,
+813,621,Roaming,In Progress,2026-07-07,
+814,1418,Customer Support,Resolved,2026-02-06,2026-02-06
+815,1045,Network,Resolved,2025-09-26,2025-10-22
+816,2686,Data Speed,Resolved,2026-07-30,2026-07-31
+817,66,Billing,Open,2026-06-09,
+818,2690,Roaming,Open,2025-10-16,
+819,1297,Billing,In Progress,2025-10-01,
+820,2628,Service Quality,Closed,2026-06-19,2026-06-22
+821,461,Roaming,Open,2026-07-02,
+822,2106,Roaming,In Progress,2026-06-30,
+823,1781,Billing,Closed,2026-05-07,2026-05-28
+824,112,Roaming,Resolved,2026-03-07,2026-03-11
+825,498,Roaming,Open,2026-05-01,
+826,270,Billing,Open,2026-07-13,
+827,762,Service Quality,Resolved,2026-05-12,2026-06-04
+828,2975,Customer Support,In Progress,2026-05-22,
+829,2247,Data Speed,Open,2025-11-05,
+830,2265,Customer Support,Closed,2026-01-18,2026-01-27
+831,2211,Network,Closed,2024-06-15,2024-06-23
+832,1561,Data Speed,Resolved,2025-08-07,2025-08-22
+833,643,Network,In Progress,2025-11-10,
+834,700,Billing,In Progress,2026-03-04,
+835,2904,Customer Support,In Progress,2025-09-28,
+836,2521,Data Speed,Open,2025-05-10,
+837,2981,Data Speed,Resolved,2026-04-22,2026-05-22
+838,2473,Roaming,In Progress,2026-05-13,
+839,1630,Data Speed,Closed,2026-07-03,2026-07-23
+840,413,Billing,Closed,2026-07-12,2026-07-18
+841,2128,Network,Closed,2025-11-06,2025-11-30
+842,2428,Service Quality,Open,2025-12-21,
+843,1716,Data Speed,Closed,2026-06-17,2026-06-20
+844,183,Network,Closed,2026-03-17,2026-04-14
+845,1548,Network,In Progress,2026-05-29,
+846,10,Service Quality,In Progress,2026-07-08,
+847,2279,Data Speed,In Progress,2026-07-27,
+848,2850,Billing,Open,2025-01-01,
+849,1408,Network,Closed,2026-02-20,2026-03-09
+850,655,Data Speed,In Progress,2025-10-09,
+851,1384,Service Quality,Open,2025-10-07,
+852,2958,Billing,Resolved,2025-09-06,2025-10-05
+853,2995,Service Quality,Resolved,2025-07-08,2025-07-30
+854,1240,Billing,Resolved,2026-01-04,2026-01-10
+855,2511,Data Speed,Resolved,2026-05-21,2026-06-06
+856,188,Data Speed,Closed,2025-11-01,2025-11-22
+857,968,Network,Closed,2026-02-26,2026-03-19
+858,1091,Data Speed,Open,2026-07-05,
+859,3,Customer Support,Open,2026-04-11,
+860,2513,Customer Support,Resolved,2025-01-05,2025-01-29
+861,2138,Billing,In Progress,2026-03-08,
+862,2620,Data Speed,Closed,2026-05-16,2026-06-01
+863,1078,Billing,Closed,2025-07-16,2025-07-24
+864,1115,Customer Support,Resolved,2026-02-18,2026-02-21
+865,1636,Data Speed,Resolved,2026-07-05,2026-07-11
+866,557,Data Speed,In Progress,2026-03-09,
+867,138,Billing,In Progress,2026-04-06,
+868,42,Service Quality,Closed,2024-12-05,2024-12-08
+869,2852,Customer Support,Open,2025-05-12,
+870,4,Network,In Progress,2025-10-27,
+871,111,Service Quality,Resolved,2026-05-10,2026-05-28
+872,2414,Roaming,Closed,2024-08-22,2024-09-03
+873,145,Billing,In Progress,2025-09-09,
+874,2378,Customer Support,Closed,2026-06-17,2026-07-16
+875,835,Billing,Open,2026-08-06,
+876,123,Roaming,Resolved,2026-05-16,2026-05-19
+877,1530,Data Speed,Closed,2024-07-03,2024-07-28
+878,669,Roaming,Closed,2025-11-02,2025-12-01
+879,2233,Billing,Closed,2025-02-07,2025-02-22
+880,2197,Service Quality,Closed,2024-10-23,2024-10-25
+881,1397,Service Quality,Open,2026-01-30,
+882,998,Billing,Closed,2026-05-22,2026-06-07
+883,2984,Service Quality,Closed,2025-02-26,2025-03-18
+884,1591,Roaming,Closed,2025-12-26,2026-01-09
+885,2790,Service Quality,Open,2026-05-11,
+886,2167,Roaming,In Progress,2026-06-22,
+887,1863,Roaming,Closed,2024-10-19,2024-10-28
+888,1462,Customer Support,Closed,2025-07-30,2025-08-23
+889,611,Data Speed,In Progress,2025-10-03,
+890,1936,Billing,Resolved,2026-04-19,2026-04-19
+891,262,Service Quality,Open,2025-10-15,
+892,2265,Network,Closed,2026-01-22,2026-02-03
+893,940,Network,Closed,2025-12-05,2025-12-27
+894,126,Billing,Open,2026-02-07,
+895,1461,Billing,Open,2026-04-22,
+896,2962,Customer Support,Open,2026-07-28,
+897,2278,Customer Support,Resolved,2026-06-30,2026-07-10
+898,2972,Service Quality,Closed,2025-02-19,2025-03-03
+899,754,Customer Support,In Progress,2025-11-17,
+900,626,Billing,Closed,2025-08-12,2025-08-27
+901,432,Customer Support,Closed,2026-02-03,2026-02-09
+902,1314,Service Quality,Closed,2026-04-04,2026-04-20
+903,642,Customer Support,Closed,2025-06-30,2025-07-09
+904,1689,Network,Open,2025-10-28,
+905,2303,Roaming,Open,2026-03-30,
+906,1975,Billing,In Progress,2025-09-25,
+907,1764,Data Speed,Open,2025-09-29,
+908,1350,Service Quality,In Progress,2026-01-13,
+909,2653,Network,Closed,2026-07-27,2026-07-30
+910,2162,Billing,Open,2024-02-05,
+911,1861,Service Quality,Closed,2025-11-15,2025-12-08
+912,470,Customer Support,Open,2026-08-05,
+913,1663,Service Quality,Open,2024-09-18,
+914,1428,Roaming,Resolved,2025-09-08,2025-09-27
+915,2575,Roaming,In Progress,2025-08-07,
+916,2207,Customer Support,Resolved,2026-07-31,2026-08-03
+917,1010,Billing,In Progress,2026-01-27,
+918,2113,Billing,Closed,2026-07-28,2026-08-04
+919,1422,Customer Support,In Progress,2025-11-18,
+920,2025,Customer Support,In Progress,2025-10-22,
+921,1411,Billing,Open,2026-01-17,
+922,2880,Data Speed,In Progress,2026-07-02,
+923,2297,Data Speed,Closed,2026-04-14,2026-04-22
+924,1064,Network,Closed,2026-05-12,2026-05-28
+925,911,Network,In Progress,2024-06-15,
+926,2440,Service Quality,Closed,2026-01-10,2026-01-23
+927,2363,Billing,In Progress,2026-05-11,
+928,2430,Billing,Closed,2026-04-27,2026-05-12
+929,374,Service Quality,In Progress,2025-11-28,
+930,1083,Data Speed,Closed,2026-04-23,2026-05-01
+931,2872,Roaming,In Progress,2025-12-20,
+932,2693,Billing,In Progress,2026-06-01,
+933,49,Network,Open,2026-07-15,
+934,1250,Billing,Resolved,2026-06-28,2026-07-11
+935,740,Network,In Progress,2025-07-22,
+936,82,Data Speed,Closed,2024-10-08,2024-10-19
+937,2911,Billing,Open,2026-05-05,
+938,1836,Roaming,Open,2026-06-09,
+939,947,Service Quality,Closed,2026-05-31,2026-06-03
+940,1487,Network,Open,2026-07-15,
+941,2645,Network,In Progress,2025-10-25,
+942,379,Customer Support,Open,2026-06-15,
+943,1944,Data Speed,Closed,2025-03-14,2025-04-06
+944,867,Service Quality,In Progress,2025-12-18,
+945,2106,Service Quality,Open,2025-09-02,
+946,1865,Data Speed,Resolved,2026-06-25,2026-06-27
+947,1137,Service Quality,Resolved,2026-07-27,2026-07-27
+948,413,Roaming,Open,2026-07-18,
+949,1810,Data Speed,In Progress,2026-04-09,
+950,2933,Network,In Progress,2025-07-05,
+951,1633,Service Quality,Resolved,2025-05-05,2025-05-13
+952,381,Billing,Open,2026-07-01,
+953,2061,Data Speed,Resolved,2025-11-07,2025-11-20
+954,1100,Service Quality,Closed,2026-08-03,2026-08-03
+955,1049,Roaming,Resolved,2025-09-04,2025-09-29
+956,1016,Customer Support,Open,2026-03-01,
+957,610,Customer Support,Closed,2026-07-14,2026-07-26
+958,2004,Roaming,In Progress,2025-12-31,
+959,2418,Customer Support,Resolved,2026-01-08,2026-02-06
+960,2677,Data Speed,Resolved,2026-01-26,2026-01-28
+961,2391,Roaming,Resolved,2025-01-14,2025-01-18
+962,2772,Network,In Progress,2024-06-03,
+963,1282,Customer Support,Closed,2026-02-26,2026-03-01
+964,2322,Network,In Progress,2026-04-26,
+965,334,Customer Support,Closed,2026-07-19,2026-08-01
+966,2241,Data Speed,In Progress,2026-01-26,
+967,2731,Roaming,In Progress,2025-09-07,
+968,2,Network,In Progress,2025-03-09,
+969,303,Billing,In Progress,2026-03-03,
+970,754,Network,Open,2025-07-25,
+971,2639,Network,In Progress,2026-04-07,
+972,2069,Network,Resolved,2026-05-27,2026-06-10
+973,1828,Service Quality,In Progress,2026-07-19,
+974,2684,Roaming,In Progress,2025-07-04,
+975,171,Roaming,In Progress,2026-06-30,
+976,1688,Service Quality,In Progress,2026-01-16,
+977,2265,Network,Resolved,2026-05-22,2026-06-13
+978,2178,Billing,Closed,2025-07-13,2025-07-25
+979,1570,Network,In Progress,2026-05-04,
+980,237,Service Quality,Open,2026-06-25,
+981,2430,Network,Open,2026-08-05,
+982,1025,Network,Resolved,2026-05-09,2026-06-06
+983,2354,Roaming,In Progress,2026-05-24,
+984,2612,Customer Support,Resolved,2026-05-18,2026-05-23
+985,1391,Customer Support,Closed,2026-02-18,2026-03-02
+986,2649,Customer Support,Resolved,2026-07-20,2026-07-31
+987,173,Network,In Progress,2024-12-22,
+988,2116,Network,In Progress,2024-10-08,
+989,1610,Data Speed,Closed,2026-07-22,2026-08-01
+990,1398,Data Speed,Closed,2025-02-19,2025-03-13
+991,2050,Roaming,Open,2025-02-19,
+992,917,Data Speed,In Progress,2026-05-29,
+993,2446,Billing,In Progress,2024-12-19,
+994,820,Roaming,Resolved,2026-01-24,2026-02-16
+995,692,Data Speed,In Progress,2026-05-18,
+996,2758,Customer Support,Resolved,2026-03-08,2026-03-28
+997,1238,Roaming,Open,2026-02-10,
+998,616,Network,Open,2026-07-30,
+999,2178,Customer Support,In Progress,2024-02-17,
+1000,2515,Service Quality,Closed,2026-07-28,2026-08-02
+1001,1362,Data Speed,Closed,2026-08-05,2026-08-06
+1002,157,Billing,Open,2026-01-15,
+1003,2945,Billing,In Progress,2026-01-26,
+1004,2116,Data Speed,Closed,2024-09-13,2024-09-22
+1005,969,Billing,Open,2026-07-06,
+1006,2229,Data Speed,Closed,2026-07-23,2026-08-07
+1007,1904,Service Quality,Resolved,2025-03-02,2025-03-15
+1008,349,Customer Support,Resolved,2026-03-15,2026-04-04
+1009,2728,Roaming,Resolved,2026-04-20,2026-05-06
+1010,282,Network,Open,2026-08-05,
+1011,2270,Billing,Closed,2026-07-28,2026-08-06
+1012,89,Roaming,Resolved,2025-05-18,2025-06-15
+1013,556,Data Speed,Resolved,2026-04-30,2026-05-28
+1014,511,Customer Support,Open,2026-04-02,
+1015,665,Customer Support,Resolved,2025-11-04,2025-12-03
+1016,578,Service Quality,Closed,2026-03-04,2026-03-12
+1017,2981,Data Speed,Resolved,2025-11-30,2025-12-13
+1018,1414,Customer Support,Open,2024-11-20,
+1019,4,Roaming,Closed,2026-03-26,2026-04-05
+1020,485,Network,Closed,2025-08-23,2025-09-12
+1021,174,Service Quality,In Progress,2025-09-11,
+1022,2138,Roaming,Open,2026-07-09,
+1023,2274,Data Speed,Closed,2025-12-05,2025-12-22
+1024,2631,Billing,Open,2025-09-26,
+1025,465,Data Speed,In Progress,2025-12-25,
+1026,44,Roaming,Closed,2026-03-23,2026-03-30
+1027,912,Customer Support,Closed,2026-03-01,2026-03-29
+1028,1348,Billing,Open,2025-06-13,
+1029,217,Data Speed,Closed,2025-03-13,2025-04-01
+1030,2223,Service Quality,In Progress,2026-03-07,
+1031,112,Billing,Resolved,2026-03-26,2026-03-28
+1032,800,Network,In Progress,2026-02-10,
+1033,538,Data Speed,Closed,2026-07-24,2026-07-30
+1034,2117,Data Speed,Closed,2025-05-30,2025-06-24
+1035,2313,Service Quality,In Progress,2025-06-06,
+1036,1824,Network,Closed,2024-07-28,2024-08-10
+1037,2196,Network,Closed,2026-05-23,2026-06-09
+1038,6,Billing,Open,2026-02-21,
+1039,1497,Network,Open,2025-01-18,
+1040,1467,Customer Support,Open,2024-10-08,
+1041,1283,Data Speed,Resolved,2026-06-21,2026-07-13
+1042,1169,Network,Resolved,2026-04-23,2026-04-30
+1043,451,Service Quality,Open,2026-06-17,
+1044,2812,Billing,Open,2025-01-19,
+1045,2816,Network,Open,2026-06-09,
+1046,1802,Data Speed,Resolved,2026-06-12,2026-06-13
+1047,141,Billing,Closed,2026-07-04,2026-07-22
+1048,2880,Billing,Closed,2025-08-14,2025-08-27
+1049,2250,Roaming,Resolved,2026-04-25,2026-05-20
+1050,667,Roaming,In Progress,2026-06-23,
+1051,1358,Billing,Resolved,2026-06-06,2026-06-18
+1052,1588,Service Quality,Open,2026-06-01,
+1053,2917,Network,In Progress,2026-07-08,
+1054,1182,Billing,Open,2025-10-26,
+1055,130,Roaming,In Progress,2026-04-16,
+1056,427,Billing,Resolved,2025-04-24,2025-05-04
+1057,1569,Service Quality,Resolved,2026-05-08,2026-05-17
+1058,4,Roaming,Resolved,2025-12-18,2025-12-22
+1059,290,Roaming,Closed,2026-07-13,2026-07-22
+1060,1640,Service Quality,In Progress,2025-10-24,
+1061,1334,Roaming,In Progress,2026-06-19,
+1062,41,Roaming,In Progress,2026-02-19,
+1063,561,Data Speed,In Progress,2024-09-04,
+1064,1263,Data Speed,Closed,2025-07-30,2025-08-26
+1065,1033,Roaming,Closed,2025-02-03,2025-02-13
+1066,1467,Network,Open,2026-03-18,
+1067,1403,Service Quality,Resolved,2025-04-29,2025-05-17
+1068,179,Service Quality,Resolved,2025-12-30,2025-12-31
+1069,2948,Customer Support,Resolved,2026-05-07,2026-05-26
+1070,1276,Data Speed,Resolved,2026-05-06,2026-05-25
+1071,1843,Network,Open,2025-11-17,
+1072,1971,Customer Support,In Progress,2026-07-25,
+1073,1290,Roaming,Open,2026-06-14,
+1074,2852,Billing,Open,2025-04-18,
+1075,2260,Customer Support,In Progress,2025-11-05,
+1076,1030,Data Speed,In Progress,2026-01-09,
+1077,2997,Customer Support,In Progress,2025-06-21,
+1078,186,Data Speed,Closed,2026-01-06,2026-01-31
+1079,2561,Roaming,Closed,2026-06-08,2026-06-16
+1080,1604,Service Quality,In Progress,2024-09-14,
+1081,2684,Service Quality,Resolved,2026-01-08,2026-01-27
+1082,1229,Customer Support,Resolved,2026-07-25,2026-07-26
+1083,1542,Network,In Progress,2025-02-26,
+1084,614,Roaming,In Progress,2026-04-09,
+1085,1467,Customer Support,Open,2025-09-10,
+1086,1676,Billing,Closed,2026-04-12,2026-04-23
+1087,1136,Data Speed,In Progress,2025-04-26,
+1088,514,Customer Support,Open,2026-07-06,
+1089,1609,Data Speed,Resolved,2026-07-03,2026-07-28
+1090,2297,Customer Support,Open,2026-03-21,
+1091,2875,Data Speed,In Progress,2025-12-22,
+1092,2593,Network,In Progress,2025-12-09,
+1093,1587,Data Speed,Closed,2025-06-22,2025-07-01
+1094,2068,Customer Support,Closed,2025-12-11,2025-12-16
+1095,595,Billing,Closed,2026-04-27,2026-05-21
+1096,624,Customer Support,In Progress,2026-08-05,
+1097,1280,Service Quality,Open,2025-04-01,
+1098,1712,Network,Resolved,2025-09-05,2025-09-13
+1099,292,Roaming,In Progress,2025-09-30,
+1100,1678,Customer Support,In Progress,2026-07-04,
+1101,2347,Network,Open,2026-07-23,
+1102,485,Customer Support,Closed,2026-01-12,2026-01-20
+1103,1807,Roaming,In Progress,2026-08-05,
+1104,1373,Roaming,Open,2026-02-01,
+1105,2673,Roaming,Open,2026-02-04,
+1106,2283,Roaming,Resolved,2026-07-12,2026-07-18
+1107,1129,Billing,Resolved,2026-07-16,2026-07-31
+1108,174,Customer Support,Resolved,2025-02-04,2025-02-20
+1109,454,Service Quality,In Progress,2026-05-27,
+1110,611,Network,Open,2025-12-04,
+1111,2151,Network,Resolved,2025-04-03,2025-04-26
+1112,2532,Customer Support,Open,2026-02-11,
+1113,2095,Billing,Resolved,2026-06-30,2026-07-28
+1114,2461,Data Speed,Resolved,2026-01-11,2026-01-18
+1115,1504,Data Speed,In Progress,2026-03-24,
+1116,1427,Network,Closed,2025-07-21,2025-07-22
+1117,1743,Roaming,Resolved,2024-08-03,2024-08-03
+1118,2737,Service Quality,In Progress,2026-07-26,
+1119,936,Service Quality,In Progress,2026-07-17,
+1120,2718,Customer Support,Closed,2025-01-04,2025-01-26
+1121,1744,Customer Support,Resolved,2026-01-29,2026-02-15
+1122,1562,Customer Support,Closed,2026-05-16,2026-05-19
+1123,1758,Customer Support,Open,2025-12-08,
+1124,1794,Billing,Resolved,2026-07-17,2026-07-20
+1125,368,Service Quality,Open,2025-09-26,
+1126,277,Data Speed,Open,2025-12-24,
+1127,2565,Roaming,Closed,2025-10-03,2025-10-28
+1128,262,Service Quality,Open,2025-12-14,
+1129,2978,Roaming,Closed,2024-07-19,2024-07-24
+1130,2584,Roaming,Closed,2026-01-04,2026-01-05
+1131,2362,Service Quality,Open,2025-12-16,
+1132,1518,Service Quality,Resolved,2026-07-11,2026-07-30
+1133,2450,Network,In Progress,2026-06-14,
+1134,2588,Data Speed,In Progress,2024-07-15,
+1135,1681,Service Quality,Resolved,2026-08-05,2026-08-06
+1136,115,Billing,Open,2026-02-27,
+1137,2631,Service Quality,Resolved,2025-09-02,2025-09-18
+1138,1237,Data Speed,In Progress,2024-09-05,
+1139,1029,Data Speed,Open,2025-09-24,
+1140,678,Customer Support,Closed,2026-05-27,2026-05-29
+1141,1004,Billing,In Progress,2026-06-29,
+1142,1262,Roaming,Open,2025-01-14,
+1143,2779,Billing,Resolved,2025-12-02,2025-12-17
+1144,1885,Billing,In Progress,2025-10-05,
+1145,1627,Billing,In Progress,2025-04-25,
+1146,306,Network,Open,2024-10-26,
+1147,1667,Network,Closed,2026-07-29,2026-07-29
+1148,2927,Service Quality,Open,2025-04-06,
+1149,2956,Service Quality,Closed,2025-04-29,2025-05-18
+1150,2457,Roaming,Closed,2024-10-21,2024-10-29
+1151,375,Roaming,Open,2024-10-22,
+1152,2271,Billing,Closed,2025-05-27,2025-06-15
+1153,2812,Customer Support,Resolved,2024-08-01,2024-08-13
+1154,24,Billing,Closed,2026-04-26,2026-05-25
+1155,1788,Customer Support,Open,2026-06-17,
+1156,2855,Data Speed,Resolved,2026-07-09,2026-07-10
+1157,1645,Customer Support,Closed,2025-11-11,2025-12-07
+1158,1323,Data Speed,Open,2026-06-17,
+1159,60,Data Speed,In Progress,2026-05-03,
+1160,759,Service Quality,Closed,2026-06-04,2026-06-25
+1161,1437,Network,Open,2025-05-21,
+1162,993,Network,Closed,2025-09-18,2025-10-08
+1163,794,Billing,Open,2026-05-14,
+1164,746,Service Quality,Open,2025-11-23,
+1165,77,Billing,Closed,2026-07-26,2026-08-05
+1166,1309,Billing,Open,2026-04-25,
+1167,1165,Roaming,Resolved,2026-05-02,2026-06-01
+1168,930,Data Speed,In Progress,2025-09-10,
+1169,1924,Billing,In Progress,2025-09-07,
+1170,2529,Customer Support,Closed,2024-11-22,2024-12-13
+1171,1292,Customer Support,Closed,2025-08-30,2025-09-24
+1172,1642,Billing,Open,2025-11-16,
+1173,2345,Service Quality,Closed,2026-07-05,2026-08-01
+1174,1887,Network,Closed,2026-03-25,2026-04-05
+1175,2978,Data Speed,Open,2025-12-19,
+1176,1236,Billing,Resolved,2025-11-08,2025-11-13
+1177,2051,Customer Support,Resolved,2025-11-30,2025-12-05
+1178,1029,Roaming,Resolved,2026-02-05,2026-02-19
+1179,2678,Customer Support,In Progress,2026-04-10,
+1180,1178,Service Quality,In Progress,2026-07-05,
+1181,584,Customer Support,In Progress,2025-01-18,
+1182,1365,Customer Support,In Progress,2025-08-12,
+1183,874,Service Quality,Resolved,2024-11-24,2024-11-24
+1184,1201,Data Speed,Resolved,2026-07-30,2026-08-04
+1185,249,Network,Open,2026-02-12,
+1186,624,Roaming,Resolved,2026-07-24,2026-08-02
+1187,403,Billing,Open,2025-01-25,
+1188,472,Service Quality,Open,2026-07-27,
+1189,2299,Customer Support,In Progress,2025-01-05,
+1190,2527,Network,In Progress,2025-10-05,
+1191,2353,Billing,Open,2025-10-17,
+1192,1579,Roaming,Resolved,2026-07-15,2026-07-29
+1193,515,Service Quality,Closed,2025-09-08,2025-09-26
+1194,1558,Roaming,In Progress,2025-10-12,
+1195,2033,Data Speed,Open,2025-01-12,
+1196,1447,Network,Resolved,2026-07-22,2026-07-28
+1197,1771,Billing,In Progress,2026-04-16,
+1198,1871,Service Quality,Open,2026-04-20,
+1199,2038,Network,In Progress,2026-07-07,
+1200,2039,Roaming,Resolved,2025-08-12,2025-08-12
