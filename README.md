@@ -14,7 +14,7 @@ An end-to-end data warehouse and churn analytics project: raw telecom data is cl
 ## Dashboard
 
 <!-- Add your screenshots to /images and update the paths -->
-![Executive Overview](images/executive_overview.png)
+![Executive Overview](executive_overview.png)
 
 ---
 
